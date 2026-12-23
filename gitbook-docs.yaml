@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS AdsLight Tutorial
+  structure:
+    - type: space
+      key: space-adslight-tutorial
+      title: XOOPS AdsLight Tutorial
+      path: adslight-tutorial
+      default: true
+      content:
+        directory: ./
